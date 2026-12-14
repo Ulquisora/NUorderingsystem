@@ -33,14 +33,14 @@
         android:layout_marginBottom="32dp" />
 
     <EditText
-        android:id="@+id/etUsername"
+        android:id="@+id/edtUsername"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Username"
         android:layout_marginBottom="16dp" />
 
     <EditText
-        android:id="@+id/etPassword"
+        android:id="@+id/edtPassword"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Password"
